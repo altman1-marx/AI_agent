@@ -1,0 +1,72 @@
+{
+  "candidate_name": "马顾嘉",
+  "location": "上海",
+  "resume_pdf": "C:/Users/Altman/OneDrive/桌面/马顾嘉-Resume-2026-fixed.pdf",
+  "output_dir": "F:/work/AI Agent/output",
+  "salary_rules": {
+    "private_min_k": 15,
+    "foreign_state_institution_min_k": 12
+  },
+  "target_roles": [
+    "数据科学家",
+    "数据科学工程师",
+    "机器学习工程师",
+    "算法工程师 机器学习",
+    "数据分析师 Python SQL",
+    "商业数据分析师 Python SQL",
+    "风控数据分析师",
+    "风控策略分析师",
+    "数据挖掘工程师",
+    "大数据工程师 PySpark",
+    "数据工程师 Spark SQL",
+    "AI ML 数据工程师"
+  ],
+  "skill_keywords": [
+    "Python",
+    "SQL",
+    "PySpark",
+    "Spark",
+    "机器学习",
+    "XGBoost",
+    "Sklearn",
+    "PyTorch",
+    "TensorFlow",
+    "Tableau",
+    "Power BI",
+    "风控",
+    "特征工程",
+    "数据建模",
+    "FMCG",
+    "零售分析"
+  ],
+  "job_sites": [
+    "nowcoder.com",
+    "liepin.com",
+    "zhaopin.com",
+    "51job.com",
+    "lagou.com",
+    "bosszhipin.com",
+    "linkedin.com/jobs",
+    "fenbi.com"
+  ],
+  "company_type_overrides": {
+    "拼多多": "private",
+    "PDD": "private",
+    "百融云创": "private",
+    "维信金科": "private",
+    "Vcredit": "private",
+    "安客诚": "foreign",
+    "凯捷": "foreign",
+    "Capgemini": "foreign",
+    "大金": "foreign",
+    "NielsenIQ": "foreign"
+  },
+  "query_extra_terms": [
+    "招聘",
+    "薪资",
+    "15k",
+    "20k",
+    "1-3年",
+    "硕士"
+  ]
+}
